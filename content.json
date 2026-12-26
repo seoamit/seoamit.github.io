@@ -2,25 +2,27 @@
   "site": {
     "url": "https://seoamit.github.io/",
     "brandLetters": "AmitSEO",
-    "metaTitle": "Amit Sutar — Senior SEO Executive | Technical SEO & Organic Growth",
-    "metaDescription": "Interactive SEO portfolio of Amit Sutar, Senior SEO Executive & Analyst with 6+ years of experience in Technical SEO, Local SEO, CRO, and AI Search (Google AI Overviews).",
+    "metaTitle": "Amit Sutar — SEO Specialist at Clickmatix | Technical SEO & Organic Growth",
+    "metaDescription": "Interactive SEO portfolio of Amit Sutar, Search Engine Optimization Specialist at Clickmatix with 6+ years of experience across Australian and Indian markets in Technical SEO, Local SEO, CRO, and AI Search.",
     "lastUpdated": "December 2026"
   },
   "profile": {
     "name": "Amit Sutar",
     "initials": "AS",
     "photoUrl": "",
-    "role": "Senior SEO Executive / Analyst",
+    "role": "Search Engine Optimization Specialist",
+    "company": "Clickmatix",
+    "statusLabel": "SEO Specialist @ Clickmatix · Mumbai",
     "tagline": "Technical SEO · Organic Growth · AI Search",
-    "location": "Kandivali, Mumbai, India",
+    "location": "Mumbai, Maharashtra, India",
     "email": "sutaramit26@gmail.com",
     "phone": "+91 96190 39115",
     "linkedinUrl": "https://www.linkedin.com/in/amit-sutar-a6694a177/",
     "githubUrl": "https://github.com/seoamit",
     "resumePdfUrl": "",
-    "availabilityLabel": "Open to Senior SEO Analyst, SEO Specialist & Organic Growth Roles",
+    "availabilityLabel": "Search Engine Optimization Specialist at Clickmatix — open to connecting on SEO, organic growth & AI search",
     "yearsExperience": "6+",
-    "summary": "SEO professional with 6+ years of experience managing and optimizing websites across local services, B2B, SaaS, and e-commerce industries. Experienced in technical SEO audits, keyword research, content strategy, site architecture, link building, CRO, and emerging AI search (AEO/GEO) workflows."
+    "summary": "SEO professional with 6+ years of experience working across Australian and Indian markets, managing organic growth initiatives for businesses in local services, B2B, SaaS, and e-commerce. Experienced in technical SEO audits, keyword research, content strategy, site architecture, link building, CRO, and emerging AI search (AEO/GEO) workflows."
   },
   "stats": [
     { "value": "6+ Yrs", "label": "SEO Experience", "accent": "default" },
@@ -32,11 +34,11 @@
     {
       "query": "amit sutar seo mumbai",
       "tab": "all",
-      "aiSummary": "Amit Sutar is a <strong>Senior SEO Executive &amp; Analyst</strong> based in Mumbai with <strong>6+ years of experience</strong> scaling organic traffic and leads across local services, B2B, SaaS, and e-commerce. At <strong>Blurbpoint Media</strong>, he manages 10+ Australian local business campaigns and has earned client content citations in <strong>Google AI Overviews</strong>.",
+      "aiSummary": "Amit Sutar is a <strong>Search Engine Optimization Specialist at Clickmatix</strong> based in Mumbai with <strong>6+ years of experience</strong> across Australian and Indian markets in local services, B2B, SaaS, and e-commerce. Previously at <strong>Blurbpoint Media</strong> (4 yrs) and <strong>Whataportrait.com</strong> (3+ yrs), he has scaled organic leads and earned client content citations in <strong>Google AI Overviews</strong>.",
       "sources": [
-        { "label": "Blurbpoint Media (2022–Present)", "target": "experience" },
-        { "label": "4 Verified Case Studies", "target": "cases" },
-        { "label": "3 Certs (2025)", "target": "tools" }
+        { "label": "Clickmatix (Dec 2026–Present)", "target": "experience" },
+        { "label": "Blurbpoint Media (4 yrs)", "target": "experience" },
+        { "label": "4 Verified Case Studies", "target": "cases" }
       ]
     },
     {
@@ -52,7 +54,7 @@
     {
       "query": "ai overview & aeo skills",
       "tab": "skills",
-      "aiSummary": "Certified in <strong>AI Visibility Essentials (Semrush, Dec 2025)</strong>, Amit blends semantic SEO, topical authority, entity optimization, and structured data using workflows with <strong>ChatGPT, Claude, Gemini, and Perplexity</strong> — with published client content featured inside <strong>Google AI Overviews</strong>.",
+      "aiSummary": "Certified in <strong>AI Visibility Essentials with Semrush (Dec 2025)</strong>, Amit blends semantic SEO, topical authority, entity optimization, and structured data using workflows with <strong>ChatGPT, Claude, Gemini, and Perplexity</strong> — with published client content featured inside <strong>Google AI Overviews</strong>.",
       "sources": [
         { "label": "AI & Emerging Search", "target": "skills" },
         { "label": "Technical SEO", "target": "skills" },
@@ -62,11 +64,11 @@
     {
       "query": "work experience timeline",
       "tab": "experience",
-      "aiSummary": "Amit’s 6+ year journey progressed from <strong>B.Com &amp; IT</strong> and <strong>Advanced Digital Marketing</strong> in Mumbai to <strong>Krearty International</strong> (Intern → Executive, +25% traffic in Year 1, 50+ landing pages, 40+ backlinks) and <strong>Blurbpoint Media</strong> (Senior SEO Executive/Analyst leading 10+ AU local SEO campaigns).",
+      "aiSummary": "Amit’s journey spans <strong>Whataportrait.com</strong> (SEO Intern / Executive, Apr 2019 – Apr 2022, 3 yrs 1 mo), <strong>Blurbpoint Media</strong> (SEO Analyst, Apr 2022 – Mar 2026, 4 yrs managing 10+ AU local SEO campaigns), and his current role as <strong>Search Engine Optimization Specialist at Clickmatix</strong> (Dec 2026 – Present).",
       "sources": [
+        { "label": "Clickmatix", "target": "experience" },
         { "label": "Blurbpoint Media", "target": "experience" },
-        { "label": "Krearty International", "target": "experience" },
-        { "label": "Operating Media", "target": "experience" }
+        { "label": "Whataportrait.com", "target": "experience" }
       ]
     }
   ],
@@ -77,8 +79,8 @@
       "tab": "cases"
     },
     {
-      "title": "Blurbpoint Media",
-      "subtitle": "10+ AU local clients, technical audits & AI Overviews.",
+      "title": "Career Journey",
+      "subtitle": "Clickmatix, Blurbpoint Media (4 yrs) & Whataportrait.com.",
       "tab": "experience"
     },
     {
@@ -87,18 +89,30 @@
       "tab": "skills"
     },
     {
-      "title": "Contact & Hiring",
-      "subtitle": "Open to Senior SEO Analyst & Organic Growth roles.",
+      "title": "Contact & Connect",
+      "subtitle": "Email, phone, LinkedIn & GitHub profile links.",
       "tab": "contact"
     }
   ],
   "experience": [
     {
-      "period": "2022 – Present",
-      "role": "Senior SEO Executive / Analyst",
-      "company": "Blurbpoint Media, Mumbai",
-      "badge": "Current Role",
-      "summary": "Leading end-to-end SEO, technical optimization, local GBP growth, and semantic content for 10+ Australian local business clients.",
+      "period": "Dec 2026 – Present · 1 mo",
+      "role": "Search Engine Optimization Specialist",
+      "company": "Clickmatix · Full-time · Remote, Mumbai",
+      "badge": "Present",
+      "summary": "Leading organic growth initiatives as a full-time Search Engine Optimization Specialist at Clickmatix, bringing 6+ years of Technical SEO, Local SEO, CRO, and AI Search experience across Australian and Indian markets.",
+      "highlights": [
+        "Full-time remote SEO role focused on sustainable organic visibility, technical optimization, content strategy, and measurable growth.",
+        "Applying experience across local services, B2B, SaaS, e-commerce, and emerging AI search (AEO/GEO)."
+      ],
+      "tags": ["Clickmatix", "Full-time · Remote", "SEO Specialist"]
+    },
+    {
+      "period": "Apr 2022 – Mar 2026 · 4 yrs",
+      "role": "Search Engine Optimization Analyst",
+      "company": "Blurbpoint Media · Full-time · Remote, Mumbai",
+      "badge": "4 yrs",
+      "summary": "Led end-to-end SEO, technical optimization, local GBP growth, and semantic content for 10+ Australian local business clients.",
       "highlights": [
         "Managed end-to-end SEO campaigns for 10+ Australian local business clients focused on organic visibility, search rankings, traffic, and lead generation.",
         "Conducted technical SEO audits to identify and resolve crawlability, indexing, site architecture, page performance, and on-page issues.",
@@ -115,11 +129,11 @@
       "tags": ["10+ AU Clients", "Technical SEO", "GBP / Local SEO", "AI Overviews", "CRO"]
     },
     {
-      "period": "2020 – 2022",
-      "role": "SEO Intern → SEO Executive",
-      "company": "Krearty International",
-      "badge": "Promoted",
-      "summary": "Built strong foundations across WordPress SEO, content outreach, landing page optimization, and performance analysis.",
+      "period": "Apr 2019 – Apr 2022 · 3 yrs 1 mo",
+      "role": "SEO Intern / Executive",
+      "company": "Whataportrait.com · Full-time · On-site, Mumbai",
+      "badge": "3 yrs 1 mo",
+      "summary": "Built strong SEO foundations across WordPress content strategy, link building outreach, landing page optimization, and performance tracking.",
       "highlights": [
         "Developed and optimized WordPress content strategy, contributing to a +25% increase in organic traffic within the first year.",
         "Executed content outreach and link-building campaigns, acquiring 40+ backlinks.",
@@ -131,25 +145,26 @@
     },
     {
       "period": "2019 – 2020",
-      "role": "Advanced Digital Marketing",
-      "company": "Operating Media, Mumbai",
-      "badge": "Training",
-      "summary": "Specialized training in search engine optimization, analytics, content strategy, and digital growth channels.",
+      "role": "Digital Marketing, SEO",
+      "company": "Operating Media — Digital Marketing Training Institute",
+      "badge": "Grade: A+",
+      "summary": "Specialized training in search engine optimization, off-page SEO, analytics, content strategy, and digital marketing.",
       "highlights": [
-        "Hands-on grounding in SEO fundamentals, keyword strategy, analytics, and performance marketing."
+        "Graduated with Grade A+ in Digital Marketing & SEO.",
+        "Hands-on grounding in off-page SEO, on-page SEO, keyword strategy, and performance analytics."
       ],
-      "tags": ["Digital Marketing", "Mumbai"]
+      "tags": ["Grade: A+", "Off-Page SEO", "SEO"]
     },
     {
       "period": "2016 – 2019",
-      "role": "B.Com & Information Technology",
-      "company": "SB Vartak College, Mumbai",
-      "badge": "Degree",
-      "summary": "Undergraduate degree blending business fundamentals with information technology.",
+      "role": "Bachelor of Commerce (BCom) — General",
+      "company": "Shri Bhausaheb Vartak Arts, Commerce & Science College",
+      "badge": "Grade: A",
+      "summary": "Undergraduate degree in Business/Commerce (Grade A), building analytical and business fundamentals for growth-focused SEO.",
       "highlights": [
-        "Built analytical, business, and technical comfort that supports technical SEO audits and data-driven growth decisions."
+        "Graduated with Grade A (2016 – 2019)."
       ],
-      "tags": ["B.Com & IT", "Analytics Foundation"]
+      "tags": ["BCom", "Grade: A"]
     }
   ],
   "caseStudies": [
@@ -301,30 +316,30 @@
     { "name": "Perplexity", "category": "AI" }
   ],
   "certifications": [
-    { "title": "AI Visibility Essentials", "issuer": "Semrush", "date": "Dec 2025" },
-    { "title": "The CRAFT of Mobile SEO", "issuer": "Semrush", "date": "Nov 2025" },
+    { "title": "AI Visibility Essentials with Semrush", "issuer": "Semrush", "date": "Dec 2025" },
+    { "title": "How to Optimize for Mobile: The CRAFT of Mobile SEO", "issuer": "Semrush", "date": "Nov 2025" },
     { "title": "Google Analytics Certification", "issuer": "Google Skillshop", "date": "Oct 2025" }
   ],
   "education": [
-    { "degree": "Advanced Digital Marketing", "school": "Operating Media, Mumbai", "period": "2019 – 2020" },
-    { "degree": "B.Com & Information Technology", "school": "SB Vartak College, Mumbai", "period": "2016 – 2019" }
+    { "degree": "Digital Marketing, SEO (Grade: A+)", "school": "Operating Media, Mumbai", "period": "2019 – 2020" },
+    { "degree": "BCom, Business/Commerce (Grade: A)", "school": "Shri Bhausaheb Vartak College, Mumbai", "period": "2016 – 2019" }
   ],
   "faqs": [
+    {
+      "question": "Where does Amit Sutar currently work?",
+      "answer": "Amit Sutar works as a Search Engine Optimization Specialist at Clickmatix (Full-time, Remote, Mumbai — started Dec 2026). Previously he spent 4 years as a Search Engine Optimization Analyst at Blurbpoint Media (Apr 2022 – Mar 2026) and over 3 years at Whataportrait.com (Apr 2019 – Apr 2022)."
+    },
     {
       "question": "What makes Amit Sutar’s SEO approach different?",
       "answer": "He combines deep technical SEO (crawlability, site architecture, Core Web Vitals, schema markup) with conversion rate optimization (CRO) using Microsoft Clarity and GA4 — so organic traffic translates into real phone calls, email leads, and business revenue."
     },
     {
       "question": "What industries and markets has Amit worked in?",
-      "answer": "Over 6+ years, Amit has worked across local services, B2B, SaaS, finance, storage, home services, and e-commerce — including end-to-end SEO campaigns for 10+ Australian local business clients at Blurbpoint Media."
+      "answer": "Over 6+ years, Amit has worked across Australian and Indian markets in local services, B2B, SaaS, finance, storage, home services, and e-commerce — including end-to-end SEO campaigns for 10+ Australian local business clients at Blurbpoint Media."
     },
     {
       "question": "Does Amit have experience with Google AI Overviews and AI Search?",
-      "answer": "Yes. He earned Semrush’s AI Visibility Essentials certification in December 2025, applies entity-based optimization and structured data, works with ChatGPT/Claude/Gemini/Perplexity workflows, and has had client content featured inside Google AI Overviews."
-    },
-    {
-      "question": "How can recruiters contact Amit Sutar?",
-      "answer": "You can email sutaramit26@gmail.com or call +91 96190 39115. He is based in Kandivali, Mumbai and open to Senior SEO Analyst, SEO Specialist, and Organic Growth roles."
+      "answer": "Yes. He holds Semrush’s AI Visibility Essentials certification (Dec 2025), applies entity-based optimization and structured data, works with ChatGPT/Claude/Gemini/Perplexity workflows, and has had client content featured inside Google AI Overviews."
     }
   ]
 }

@@ -210,7 +210,7 @@ function renderResults() {
           <div class="favicon-circle" aria-hidden="true">${esc(d.profile.initials)}</div>
           <div class="cite-meta">
             <div class="cite-name">${esc(d.profile.name)} — SEO Portfolio</div>
-            <div class="cite-url">${esc(d.site.url)} › senior-seo-executive</div>
+            <div class="cite-url">${esc(d.site.url)} › seo-specialist</div>
           </div>
           <span class="rank-tag">#1 Organic Match</span>
         </div>
@@ -530,8 +530,8 @@ function renderKnowledgePanel() {
         </div>
         <div style="min-width:0;">
           <h2 class="kp-name">${esc(p.name)}</h2>
-          <div class="kp-role">${esc(p.role)}</div>
-          <div class="kp-status"><span class="status-dot"></span> Open to Roles · Mumbai</div>
+          <div class="kp-role">${esc(p.role)}${p.company ? ` · ${esc(p.company)}` : ""}</div>
+          <div class="kp-status"><span class="status-dot"></span> ${esc(p.statusLabel || "Open to Connect · Mumbai")}</div>
         </div>
       </div>
       <div class="kp-body">

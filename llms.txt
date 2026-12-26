@@ -1,13 +1,14 @@
-# Amit Sutar — Senior SEO Executive / Analyst
+# Amit Sutar — Search Engine Optimization Specialist at Clickmatix
 
 > Interactive Live SERP & AI Overview SEO Portfolio hosted at https://seoamit.github.io/
 
 ## Summary
-Amit Sutar is a Mumbai-based SEO professional with 6+ years of experience across local services, B2B, SaaS, finance, storage, home services, and e-commerce. He specializes in Technical SEO, Local SEO & Google Business Profiles (GBP), Content Strategy, Conversion Rate Optimization (CRO), and emerging AI Search (AEO/GEO, Google AI Overviews).
+Amit Sutar is a Mumbai-based SEO professional with 6+ years of experience across Australian and Indian markets in local services, B2B, SaaS, finance, storage, home services, and e-commerce. He specializes in Technical SEO, Local SEO & Google Business Profiles (GBP), Content Strategy, Conversion Rate Optimization (CRO), and emerging AI Search (AEO/GEO, Google AI Overviews).
 
 ## Work Experience
-- **Senior SEO Executive / Analyst** — Blurbpoint Media, Mumbai (2022–Present): Manages end-to-end SEO campaigns for 10+ Australian local business clients; technical audits, semantic SEO, Google AI Overviews citations, GBP optimization, and CRO.
-- **SEO Intern → SEO Executive** — Krearty International (2020–2022): +25% organic traffic in Year 1, 40+ backlinks acquired, 50+ landing pages optimized.
+- **Search Engine Optimization Specialist** — Clickmatix (Dec 2026–Present, Full-time, Remote, Mumbai).
+- **Search Engine Optimization Analyst** — Blurbpoint Media (Apr 2022–Mar 2026, 4 yrs, Full-time, Remote, Mumbai): Managed end-to-end SEO campaigns for 10+ Australian local business clients; technical audits, semantic SEO, Google AI Overviews citations, GBP optimization, and CRO.
+- **SEO Intern / Executive** — Whataportrait.com (Apr 2019–Apr 2022, 3 yrs 1 mo, Full-time, On-site, Mumbai): +25% organic traffic in Year 1, 40+ backlinks acquired, 50+ landing pages optimized.
 
 ## Verified Case Studies
 - **Local Pest Control (Local Services, 6 months):** Built digital presence from zero → +623% organic clicks, +248% impressions.
@@ -15,18 +16,18 @@ Amit Sutar is a Mumbai-based SEO professional with 6+ years of experience across
 - **Loans Agency (Finance, 8 months):** Restructured single-page site into lead engine → +252% organic users, +174% sessions, 1,386 email leads, 558 phone leads, 131 conversions.
 - **Appliance Repair & Install (Home Services, 6 months):** Speed/crawl fixes, structuring, image SEO → +102% organic sessions, +78% organic leads, +65% website calls.
 
-## Certifications (2025)
-- AI Visibility Essentials — Semrush (Dec 2025)
-- The CRAFT of Mobile SEO — Semrush (Nov 2025)
+## Certifications
+- AI Visibility Essentials with Semrush — Semrush (Issued Dec 2025 · Expires Dec 2026)
+- How to Optimize for Mobile: The CRAFT of Mobile SEO — Semrush (Issued Nov 2025 · Expired Nov 2026)
 - Google Analytics Certification — Google Skillshop (Oct 2025)
 
 ## Education
-- Advanced Digital Marketing — Operating Media, Mumbai (2019–2020)
-- B.Com & Information Technology — SB Vartak College, Mumbai (2016–2019)
+- Digital Marketing, SEO — Operating Media - Digital Marketing Training Institute (2019–2020 · Grade: A+)
+- Bachelor of Commerce (BCom) — Shri Bhausaheb Vartak Arts, Commerce & Science College (2016–2019 · Grade: A)
 
 ## Contact
 - Email: sutaramit26@gmail.com
 - Phone: +91 96190 39115
-- Location: Kandivali, Mumbai, India
+- Location: Mumbai, Maharashtra, India
 - GitHub: https://github.com/seoamit
 - LinkedIn: https://www.linkedin.com/in/amit-sutar-a6694a177/
