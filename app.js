@@ -624,7 +624,13 @@ function renderFooter() {
 
   $("#serp-footer").innerHTML = `
     <div class="footer-wordmark" aria-hidden="true">
-      <span class="c-blue">G</span><span class="c-red">r</span><span class="c-amber">o</span><span class="c-green">o</span><span class="c-blue">o</span><span class="c-amber">w</span><span class="c-red">t</span><span class="c-green">h</span>
+      <span class="brand-mark brand-mark-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4.5 16.5l5-5 3.5 3.5 6.5-6.5" />
+          <path d="M15 8.5h4.5V13" />
+        </svg>
+      </span>
+      <span class="brand-text"><span class="brand-seo">seo</span><span class="brand-amit">amit</span><span class="brand-dot">.</span></span>
     </div>
     <div class="footer-pages">
       ${pages.map((pg) => `
