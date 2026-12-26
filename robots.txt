@@ -1,4 +1,6 @@
+# Temporary draft mode: blocks search engines while you preview your portfolio.
+# When ready to go public to Google, replace "Disallow: /" with "Allow: /".
 User-agent: *
-Allow: /
+Disallow: /
 
 Sitemap: https://seoamit.github.io/sitemap.xml
