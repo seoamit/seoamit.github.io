@@ -77,6 +77,11 @@ html {
   scroll-behavior: smooth;
 }
 
+section,
+article {
+  scroll-margin-top: 165px;
+}
+
 body {
   margin: 0;
   background: var(--bg);

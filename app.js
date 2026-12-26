@@ -142,7 +142,10 @@ function renderPresets() {
 
 function updateTabUI() {
   document.querySelectorAll(".serp-tab").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.tab === state.tab);
+    const active = btn.dataset.tab === state.tab;
+    btn.classList.toggle("active", active);
+    if (active) btn.setAttribute("aria-current", "page");
+    else btn.removeAttribute("aria-current");
   });
 }
 
