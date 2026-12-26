@@ -1,0 +1,330 @@
+{
+  "site": {
+    "url": "https://seoamit.github.io/",
+    "brandLetters": "AmitSEO",
+    "metaTitle": "Amit Sutar — Senior SEO Executive | Technical SEO & Organic Growth",
+    "metaDescription": "Interactive SEO portfolio of Amit Sutar, Senior SEO Executive & Analyst with 6+ years of experience in Technical SEO, Local SEO, CRO, and AI Search (Google AI Overviews).",
+    "lastUpdated": "December 2026"
+  },
+  "profile": {
+    "name": "Amit Sutar",
+    "initials": "AS",
+    "photoUrl": "",
+    "role": "Senior SEO Executive / Analyst",
+    "tagline": "Technical SEO · Organic Growth · AI Search",
+    "location": "Kandivali, Mumbai, India",
+    "email": "sutaramit26@gmail.com",
+    "phone": "+91 96190 39115",
+    "linkedinUrl": "",
+    "githubUrl": "https://github.com/seoamit",
+    "resumePdfUrl": "",
+    "availabilityLabel": "Open to Senior SEO Analyst, SEO Specialist & Organic Growth Roles",
+    "yearsExperience": "6+",
+    "summary": "SEO professional with 6+ years of experience managing and optimizing websites across local services, B2B, SaaS, and e-commerce industries. Experienced in technical SEO audits, keyword research, content strategy, site architecture, link building, CRO, and emerging AI search (AEO/GEO) workflows."
+  },
+  "stats": [
+    { "value": "6+ Yrs", "label": "SEO Experience", "accent": "default" },
+    { "value": "+623%", "label": "Peak Click Growth", "accent": "green" },
+    { "value": "10+", "label": "AU Local Clients", "accent": "default" },
+    { "value": "1,386", "label": "Email Leads (1 Case)", "accent": "blue" }
+  ],
+  "searchPresets": [
+    {
+      "query": "amit sutar seo mumbai",
+      "tab": "all",
+      "aiSummary": "Amit Sutar is a <strong>Senior SEO Executive &amp; Analyst</strong> based in Mumbai with <strong>6+ years of experience</strong> scaling organic traffic and leads across local services, B2B, SaaS, and e-commerce. At <strong>Blurbpoint Media</strong>, he manages 10+ Australian local business campaigns and has earned client content citations in <strong>Google AI Overviews</strong>.",
+      "sources": [
+        { "label": "Blurbpoint Media (2022–Present)", "target": "experience" },
+        { "label": "4 Verified Case Studies", "target": "cases" },
+        { "label": "3 Certs (2025)", "target": "tools" }
+      ]
+    },
+    {
+      "query": "seo case studies & results",
+      "tab": "cases",
+      "aiSummary": "Across 4 documented SEO campaigns (5–8 months each), Amit built a pest control brand from scratch (<strong>+623% organic clicks</strong>), scaled a self-storage site by <strong>+519% organic sessions &amp; +500% calls</strong>, restructured a single-page loans site (<strong>1,386 email leads, 558 phone leads</strong>), and grew an appliance repair brand by <strong>+102% sessions</strong>.",
+      "sources": [
+        { "label": "Local Pest Control (+623%)", "target": "cases" },
+        { "label": "Self-Storage (+519%)", "target": "cases" },
+        { "label": "Loans Agency (+252%)", "target": "cases" }
+      ]
+    },
+    {
+      "query": "ai overview & aeo skills",
+      "tab": "skills",
+      "aiSummary": "Certified in <strong>AI Visibility Essentials (Semrush, Dec 2025)</strong>, Amit blends semantic SEO, topical authority, entity optimization, and structured data using workflows with <strong>ChatGPT, Claude, Gemini, and Perplexity</strong> — with published client content featured inside <strong>Google AI Overviews</strong>.",
+      "sources": [
+        { "label": "AI & Emerging Search", "target": "skills" },
+        { "label": "Technical SEO", "target": "skills" },
+        { "label": "Semrush 2025 Cert", "target": "tools" }
+      ]
+    },
+    {
+      "query": "work experience timeline",
+      "tab": "experience",
+      "aiSummary": "Amit’s 6+ year journey progressed from <strong>B.Com &amp; IT</strong> and <strong>Advanced Digital Marketing</strong> in Mumbai to <strong>Krearty International</strong> (Intern → Executive, +25% traffic in Year 1, 50+ landing pages, 40+ backlinks) and <strong>Blurbpoint Media</strong> (Senior SEO Executive/Analyst leading 10+ AU local SEO campaigns).",
+      "sources": [
+        { "label": "Blurbpoint Media", "target": "experience" },
+        { "label": "Krearty International", "target": "experience" },
+        { "label": "Operating Media", "target": "experience" }
+      ]
+    }
+  ],
+  "sitelinks": [
+    {
+      "title": "SEO Case Studies",
+      "subtitle": "+623% clicks, +519% sessions & 1,386 email leads.",
+      "tab": "cases"
+    },
+    {
+      "title": "Blurbpoint Media",
+      "subtitle": "10+ AU local clients, technical audits & AI Overviews.",
+      "tab": "experience"
+    },
+    {
+      "title": "Skills & AI Search",
+      "subtitle": "Technical SEO, CRO, semantic content & AEO/GEO.",
+      "tab": "skills"
+    },
+    {
+      "title": "Contact & Hiring",
+      "subtitle": "Open to Senior SEO Analyst & Organic Growth roles.",
+      "tab": "contact"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2022 – Present",
+      "role": "Senior SEO Executive / Analyst",
+      "company": "Blurbpoint Media, Mumbai",
+      "badge": "Current Role",
+      "summary": "Leading end-to-end SEO, technical optimization, local GBP growth, and semantic content for 10+ Australian local business clients.",
+      "highlights": [
+        "Managed end-to-end SEO campaigns for 10+ Australian local business clients focused on organic visibility, search rankings, traffic, and lead generation.",
+        "Conducted technical SEO audits to identify and resolve crawlability, indexing, site architecture, page performance, and on-page issues.",
+        "Developed keyword research and content strategies including keyword mapping, service-page optimization, location-page planning, and blog content.",
+        "Analyzed competitors, SERPs, and keyword gaps to uncover high-intent organic growth opportunities.",
+        "Implemented on-page improvements covering title tags, meta descriptions, heading hierarchy, internal linking, content optimization, and image SEO.",
+        "Planned and executed targeted link-building outreach and niche-relevant backlink acquisition.",
+        "Developed semantic SEO and topical authority content featured in Google AI Overviews for relevant search queries.",
+        "Worked on structured data, entity-related optimization, and AI search readiness (AEO/GEO).",
+        "Managed multiple Google Business Profiles (GBP) to increase local visibility, inbound phone calls, and business enquiries.",
+        "Used GSC, GA4, Ahrefs, Semrush, and Data Studio to monitor performance and report actionable recommendations.",
+        "Collaborated closely with content, design, and development teams on usability, technical health, and conversion rate optimization."
+      ],
+      "tags": ["10+ AU Clients", "Technical SEO", "GBP / Local SEO", "AI Overviews", "CRO"]
+    },
+    {
+      "period": "2020 – 2022",
+      "role": "SEO Intern → SEO Executive",
+      "company": "Krearty International",
+      "badge": "Promoted",
+      "summary": "Built strong foundations across WordPress SEO, content outreach, landing page optimization, and performance analysis.",
+      "highlights": [
+        "Developed and optimized WordPress content strategy, contributing to a +25% increase in organic traffic within the first year.",
+        "Executed content outreach and link-building campaigns, acquiring 40+ backlinks.",
+        "Conducted competitor keyword analysis and keyword-targeted optimization for priority search terms.",
+        "Optimized 50+ landing pages through on-page SEO, content improvements, and UX recommendations.",
+        "Analyzed website performance to spot opportunities across organic traffic, rankings, and user engagement."
+      ],
+      "tags": ["+25% Traffic Yr 1", "40+ Backlinks", "50+ Landing Pages", "WordPress"]
+    },
+    {
+      "period": "2019 – 2020",
+      "role": "Advanced Digital Marketing",
+      "company": "Operating Media, Mumbai",
+      "badge": "Training",
+      "summary": "Specialized training in search engine optimization, analytics, content strategy, and digital growth channels.",
+      "highlights": [
+        "Hands-on grounding in SEO fundamentals, keyword strategy, analytics, and performance marketing."
+      ],
+      "tags": ["Digital Marketing", "Mumbai"]
+    },
+    {
+      "period": "2016 – 2019",
+      "role": "B.Com & Information Technology",
+      "company": "SB Vartak College, Mumbai",
+      "badge": "Degree",
+      "summary": "Undergraduate degree blending business fundamentals with information technology.",
+      "highlights": [
+        "Built analytical, business, and technical comfort that supports technical SEO audits and data-driven growth decisions."
+      ],
+      "tags": ["B.Com & IT", "Analytics Foundation"]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "pest-control",
+      "num": "01",
+      "title": "Local Pest Control",
+      "sector": "Local Services",
+      "duration": "6 months",
+      "displayUrl": "amitsutar.seo › cases › local-pest-control",
+      "headlineMetric": "+623%",
+      "headlineLabel": "organic clicks",
+      "challenge": "No website existed — digital presence had to be built from scratch in a competitive local services market.",
+      "work": "Website strategy, CRO advisory, AI-assisted service and blog content, on-page SEO, and structured data implementation.",
+      "results": [
+        { "value": "+623%", "label": "Organic Clicks", "barPct": 100 },
+        { "value": "+248%", "label": "Impressions", "barPct": 58 }
+      ],
+      "sparkPoints": [54, 49, 44, 34, 24, 15, 7]
+    },
+    {
+      "id": "self-storage",
+      "num": "02",
+      "title": "Self-Storage & Moving",
+      "sector": "Storage",
+      "duration": "5 months",
+      "displayUrl": "amitsutar.seo › cases › self-storage-moving",
+      "headlineMetric": "+519%",
+      "headlineLabel": "organic sessions",
+      "challenge": "Poor UX, low organic visibility, and limited inbound lead flow across target suburbs.",
+      "work": "UX improvements, suburb-focused landing pages, technical SEO fixes, and conversion rate optimization (CRO).",
+      "results": [
+        { "value": "+519%", "label": "Organic Sessions", "barPct": 92 },
+        { "value": "+500%", "label": "Phone Calls", "barPct": 88 }
+      ],
+      "sparkPoints": [55, 50, 42, 31, 21, 12, 6]
+    },
+    {
+      "id": "loans-agency",
+      "num": "03",
+      "title": "Loans Agency",
+      "sector": "Finance",
+      "duration": "8 months",
+      "displayUrl": "amitsutar.seo › cases › loans-agency-finance",
+      "headlineMetric": "+252%",
+      "headlineLabel": "organic users",
+      "challenge": "Single-page website with limited organic leads and weak content architecture.",
+      "work": "Full site restructure, keyword and content expansion, technical SEO, internal linking architecture, and CRO improvements.",
+      "results": [
+        { "value": "+252%", "label": "Organic Users", "barPct": 78 },
+        { "value": "+174%", "label": "Sessions", "barPct": 62 },
+        { "value": "1,386", "label": "Email Leads", "barPct": 96 },
+        { "value": "558", "label": "Phone Leads", "barPct": 68 },
+        { "value": "131", "label": "Conversions", "barPct": 44 }
+      ],
+      "sparkPoints": [52, 47, 39, 32, 23, 16, 10]
+    },
+    {
+      "id": "appliance-repair",
+      "num": "04",
+      "title": "Appliance Repair & Install",
+      "sector": "Home Services",
+      "duration": "6 months",
+      "displayUrl": "amitsutar.seo › cases › appliance-repair",
+      "headlineMetric": "+102%",
+      "headlineLabel": "organic sessions",
+      "challenge": "Low search visibility, technical crawl/speed errors, and unoptimized image SEO.",
+      "work": "Page speed and crawl fixes, content structuring, heading hierarchy improvements, and image SEO.",
+      "results": [
+        { "value": "+102%", "label": "Organic Sessions", "barPct": 72 },
+        { "value": "+78%", "label": "Organic Leads", "barPct": 58 },
+        { "value": "+65%", "label": "Website Calls", "barPct": 48 }
+      ],
+      "sparkPoints": [50, 46, 41, 32, 24, 18, 12]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Technical SEO",
+      "description": "Making websites fast, crawlable, clean, and properly indexed for search engines and AI bots.",
+      "items": [
+        "Technical audits",
+        "Crawlability & indexing",
+        "Core Web Vitals",
+        "Site architecture",
+        "Schema markup",
+        "Internal linking",
+        "Indexation & canonicalization"
+      ]
+    },
+    {
+      "title": "SEO Strategy & Content",
+      "description": "Planning topical authority and intent-matched content that compounds rankings over time.",
+      "items": [
+        "Keyword research",
+        "Content strategy",
+        "Content gap analysis",
+        "On-page SEO",
+        "Content optimization",
+        "Search intent mapping",
+        "Topic clusters",
+        "Content refreshes"
+      ]
+    },
+    {
+      "title": "Growth, Performance & CRO",
+      "description": "Connecting organic visibility directly to phone calls, email enquiries, and revenue.",
+      "items": [
+        "Link building & outreach",
+        "Local SEO & Google Business Profile",
+        "B2B & SaaS SEO",
+        "E-commerce SEO",
+        "CRO & UX improvements",
+        "CTA & conversion paths",
+        "SEO reporting & analysis"
+      ]
+    },
+    {
+      "title": "AI & Emerging Search (AEO / GEO)",
+      "description": "Earning citations in Google AI Overviews and generative answer engines with strong entity signals.",
+      "items": [
+        "AI-assisted content workflows",
+        "Structured data",
+        "Entity-based optimization",
+        "AI search fundamentals",
+        "AEO / GEO concepts",
+        "Google AI Overviews"
+      ]
+    }
+  ],
+  "tools": [
+    { "name": "Ahrefs", "category": "SEO" },
+    { "name": "Semrush", "category": "SEO" },
+    { "name": "Accuranker", "category": "SEO" },
+    { "name": "SE Ranking", "category": "SEO" },
+    { "name": "ScreamingFrog", "category": "Technical" },
+    { "name": "Google Search Console", "category": "Analytics" },
+    { "name": "GA4", "category": "Analytics" },
+    { "name": "Data Studio", "category": "Analytics" },
+    { "name": "Google Tag Manager", "category": "Analytics" },
+    { "name": "Microsoft Clarity", "category": "CRO" },
+    { "name": "WordPress", "category": "CMS" },
+    { "name": "Shopify", "category": "CMS" },
+    { "name": "BigCommerce", "category": "CMS" },
+    { "name": "Magento", "category": "CMS" },
+    { "name": "ChatGPT", "category": "AI" },
+    { "name": "Claude", "category": "AI" },
+    { "name": "Gemini", "category": "AI" },
+    { "name": "Perplexity", "category": "AI" }
+  ],
+  "certifications": [
+    { "title": "AI Visibility Essentials", "issuer": "Semrush", "date": "Dec 2025" },
+    { "title": "The CRAFT of Mobile SEO", "issuer": "Semrush", "date": "Nov 2025" },
+    { "title": "Google Analytics Certification", "issuer": "Google Skillshop", "date": "Oct 2025" }
+  ],
+  "education": [
+    { "degree": "Advanced Digital Marketing", "school": "Operating Media, Mumbai", "period": "2019 – 2020" },
+    { "degree": "B.Com & Information Technology", "school": "SB Vartak College, Mumbai", "period": "2016 – 2019" }
+  ],
+  "faqs": [
+    {
+      "question": "What makes Amit Sutar’s SEO approach different?",
+      "answer": "He combines deep technical SEO (crawlability, site architecture, Core Web Vitals, schema markup) with conversion rate optimization (CRO) using Microsoft Clarity and GA4 — so organic traffic translates into real phone calls, email leads, and business revenue."
+    },
+    {
+      "question": "What industries and markets has Amit worked in?",
+      "answer": "Over 6+ years, Amit has worked across local services, B2B, SaaS, finance, storage, home services, and e-commerce — including end-to-end SEO campaigns for 10+ Australian local business clients at Blurbpoint Media."
+    },
+    {
+      "question": "Does Amit have experience with Google AI Overviews and AI Search?",
+      "answer": "Yes. He earned Semrush’s AI Visibility Essentials certification in December 2025, applies entity-based optimization and structured data, works with ChatGPT/Claude/Gemini/Perplexity workflows, and has had client content featured inside Google AI Overviews."
+    },
+    {
+      "question": "How can recruiters contact Amit Sutar?",
+      "answer": "You can email sutaramit26@gmail.com or call +91 96190 39115. He is based in Kandivali, Mumbai and open to Senior SEO Analyst, SEO Specialist, and Organic Growth roles."
+    }
+  ]
+}
