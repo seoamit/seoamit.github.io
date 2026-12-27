@@ -248,12 +248,6 @@ html[data-theme="dark"] .brand-mark {
   color: var(--ink);
 }
 
-.brand-dot {
-  font-weight: 800;
-  color: var(--green);
-  margin-left: 1px;
-}
-
 .search-form {
   flex: 1;
   min-width: 0;

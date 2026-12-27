@@ -630,7 +630,7 @@ function renderFooter() {
           <path d="M15 8.5h4.5V13" />
         </svg>
       </span>
-      <span class="brand-text"><span class="brand-seo">seo</span><span class="brand-amit">amit</span><span class="brand-dot">.</span></span>
+      <span class="brand-text"><span class="brand-seo">seo</span><span class="brand-amit">amit</span></span>
     </div>
     <div class="footer-pages">
       ${pages.map((pg) => `
